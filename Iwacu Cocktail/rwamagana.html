@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Rwamagana Glow</title>
+  <style>
+    @font-face {
+      font-family: "Caveat";
+      src: url("fonts/Caveat.ttf") format("truetype");
+      font-display: swap;
+    }
+    html, body { margin:0; background:#000; color:#fff; }
+    body { font-family:"Caveat", cursive; }
+
+    section {
+      min-height: 100vh; display:flex; justify-content:center; align-items:center;
+      background: url("assets/rwamagana.jpg") center / cover no-repeat;
+      text-align:center; padding:20px; position:relative; overflow:hidden;
+    }
+    section::before { content:""; position:absolute; inset:0; background:rgba(0,0,0,.55); z-index:0; }
+
+    .card {
+      position: relative; z-index:1; background: rgba(0,0,0,.5);
+      padding: 20px; border-radius:16px; max-width: 640px;
+    }
+    h1, p { margin: 0 0 12px 0; }
+    a.back { display:inline-block; margin-top: 16px; color:#fff; text-decoration: underline; font-size: 24px; }
+
+    .imigongo-border {
+      position:absolute; inset:0; z-index:2; pointer-events:none;
+      border:20px solid transparent;
+      border-image-source:url("assets/ex.jpg");
+      border-image-slice:60 fill; border-image-repeat:round; border-image-width:20px;
+    }
+  </style>
+</head>
+<body>
+  <section>
+    <div class="imigongo-border" aria-hidden="true"></div>
+    <div class="card">
+      <h1>Rwamagana Glow</h1>
+      <p>Rwamagana lies in the east, where golden sunshine touches the land. Known for its open landscapes and warm people, it shines with the glow of community and everyday life.</p>
+      <p>Bright and modern gin and cachaça blend with pomegranate and blueberry for a vibrant, exotic shine.</p>
+      <a class="back" href="index.html">← Back</a>
+    </div>
+  </section>
+</body>
+</html>
